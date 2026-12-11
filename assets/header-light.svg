@@ -30,7 +30,7 @@
   <g transform="translate(618, 56)">
     <rect x="0" y="0" width="306" height="122" fill="#F4F2EC" stroke="#D4D0C8" stroke-width="1"/>
     <text x="12" y="16" fill="#71717A" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9" font-weight="600" letter-spacing="0.6">SCHEMATIC: HYBRID_ARCHITECTURE</text>
-    <text x="294" y="16" text-anchor="end" fill="#8A8A94" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9">REV 2026.11</text>
+    <text x="294" y="16" text-anchor="end" fill="#8A8A94" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="9">REV 2026.12</text>
     <line x1="0" y1="24" x2="306" y2="24" stroke="#E2DFD7" stroke-width="1"/>
 
     <!-- Orthogonal Bus Lines -->
@@ -79,7 +79,7 @@
 
   <!-- Column 3 -->
   <text x="496" y="211" fill="#71717A" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">MEASURED SCALE</text>
-  <text x="496" y="230" fill="#111113" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700">101+ Prod Runs  ·  4.9 MB C11</text>
+  <text x="496" y="230" fill="#111113" font-family="Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700">114+ Prod Runs  ·  4.9 MB C11</text>
 
   <!-- Column 4 -->
   <text x="718" y="211" fill="#71717A" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6">STATUS</text>
